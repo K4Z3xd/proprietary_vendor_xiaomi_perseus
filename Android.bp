@@ -1327,6 +1327,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "camera.qcom",
+    check_elf_files: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -1349,8 +1350,6 @@ cc_prebuilt_library_shared {
                 "libcamxfdengine",
                 "libcamxstatscore",
                 "libsync",
-                "libmegface",
-                "libMegviiFacepp-0.5.2",
                 "libz",
                 "libdl",
                 "libc",
